@@ -1,0 +1,14 @@
+,Expected,Recomputed
+Sessions,28,28
+QC units,8415,8415
+Original candidates,1127,1127
+Checkpoint 3 candidates,265,265
+Original retained,247,247
+New at Checkpoint 3,18,18
+Original one-spike / zero-baseline candidates,261,261
+Those one-spike candidates surviving Checkpoint 3,0,0
+Pvalb,152,152
+Sst,94,94
+Vip,19,19
+LED,70,70
+Laser,195,195
