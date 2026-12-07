@@ -1,0 +1,9 @@
+configuration,all pulses,joint-clean pulses,changed unit flags,evaluable units
+Checkpoint 3,265,264,3,8415
+Rate 20 Hz,311,311,2,8415
+Moderate (15 Hz),374,375,3,8415
+Moderate + 10%,356,357,3,8415
+Rate 15 Hz + 15%,260,259,3,8415
+Rate 10 Hz,561,561,4,8415
+Baseline 2×,286,284,2,8415
+Rate 35 Hz,220,221,3,8415

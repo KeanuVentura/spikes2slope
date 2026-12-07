@@ -1,0 +1,196 @@
+{
+  "source": "/Volumes/WD_BLACK/Spikes2Slope/opto_results/all_opto_unit_results.csv",
+  "checkpoint3_metrics": "/Volumes/WD_BLACK/Spikes2Slope/opto_results/checkpoint3/run_ry61uvdb",
+  "nwb_cache": "/Volumes/WD_BLACK/Spikes2Slope/allen_visual_coding_data",
+  "waveform_source": "/Volumes/WD_BLACK/Spikes2Slope/opto_results/master_waveform_features.csv",
+  "versions": {
+    "pandas": "1.5.3",
+    "numpy": "1.23.5",
+    "h5py": "3.16.0",
+    "matplotlib": "3.10.9",
+    "allensdk": "2.16.2"
+  },
+  "windows_half_open_ms": {
+    "original_baseline": [
+      -10,
+      -2
+    ],
+    "original_evoked": [
+      1,
+      9
+    ],
+    "wei_baseline": [
+      -6,
+      0
+    ],
+    "wei_evoked": [
+      2,
+      8
+    ]
+  },
+  "seed": 20261203,
+  "one_at_a_time_grids": {
+    "rate_hz": [
+      0,
+      2,
+      5,
+      10,
+      15,
+      20,
+      22.5,
+      25,
+      27.5,
+      30,
+      35,
+      40,
+      50,
+      60
+    ],
+    "baseline_fold": [
+      1,
+      1.5,
+      2,
+      2.5,
+      3,
+      4,
+      5
+    ],
+    "min_spikes": [
+      0,
+      1,
+      2,
+      3,
+      5,
+      7,
+      12,
+      16,
+      23,
+      30,
+      45,
+      60
+    ],
+    "min_trials": [
+      0,
+      1,
+      2,
+      3,
+      5,
+      7,
+      10,
+      15,
+      20,
+      30,
+      40
+    ],
+    "min_response_pct": [
+      0,
+      2,
+      5,
+      10,
+      15,
+      20,
+      25,
+      30,
+      40,
+      50
+    ],
+    "min_excess_pp": [
+      null,
+      0,
+      2,
+      5,
+      10,
+      15,
+      20,
+      30
+    ]
+  },
+  "joint_grid": {
+    "rate_hz": [
+      5,
+      10,
+      15,
+      20,
+      25,
+      30,
+      40
+    ],
+    "min_response_pct": [
+      0,
+      5,
+      10,
+      15,
+      20,
+      30,
+      50
+    ]
+  },
+  "configurations": {
+    "Original": null,
+    "Checkpoint 3": {
+      "rate_hz": 25,
+      "baseline_fold": 2.5,
+      "min_spikes": 0,
+      "min_trials": 0,
+      "min_response_pct": 0,
+      "min_excess_pp": null
+    },
+    "Rate 20 Hz": {
+      "rate_hz": 20,
+      "baseline_fold": 2.5,
+      "min_spikes": 0,
+      "min_trials": 0,
+      "min_response_pct": 0,
+      "min_excess_pp": null
+    },
+    "Moderate (15 Hz)": {
+      "rate_hz": 15,
+      "baseline_fold": 2.5,
+      "min_spikes": 0,
+      "min_trials": 0,
+      "min_response_pct": 0,
+      "min_excess_pp": null
+    },
+    "Moderate + 10%": {
+      "rate_hz": 15,
+      "baseline_fold": 2.5,
+      "min_spikes": 0,
+      "min_trials": 0,
+      "min_response_pct": 10,
+      "min_excess_pp": null
+    },
+    "Rate 15 Hz + 15%": {
+      "rate_hz": 15,
+      "baseline_fold": 2.5,
+      "min_spikes": 0,
+      "min_trials": 0,
+      "min_response_pct": 15,
+      "min_excess_pp": null
+    },
+    "Rate 10 Hz": {
+      "rate_hz": 10,
+      "baseline_fold": 2.5,
+      "min_spikes": 0,
+      "min_trials": 0,
+      "min_response_pct": 0,
+      "min_excess_pp": null
+    },
+    "Baseline 2\u00d7": {
+      "rate_hz": 25,
+      "baseline_fold": 2,
+      "min_spikes": 0,
+      "min_trials": 0,
+      "min_response_pct": 0,
+      "min_excess_pp": null
+    },
+    "Rate 35 Hz": {
+      "rate_hz": 35,
+      "baseline_fold": 2.5,
+      "min_spikes": 0,
+      "min_trials": 0,
+      "min_response_pct": 0,
+      "min_excess_pp": null
+    }
+  },
+  "balanced_pulses_per_level_rank": 9
+}
