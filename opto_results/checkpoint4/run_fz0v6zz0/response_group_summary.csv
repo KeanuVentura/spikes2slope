@@ -1,0 +1,6 @@
+,responding_pct,responding_pct,latency_ms,latency_ms,latency_mad_at_least_5_trials_ms,latency_mad_at_least_5_trials_ms,waveform_duration,waveform_duration
+,count,median,count,median,count,median,count,median
+group,,,,,,,,
+Checkpoint 3,265,42.666666666666664,265,4.530927051746403,265,0.9543446340103401,265,0.302177554438861
+Recovered-only · below 10%,18,9.333333333333334,18,5.037759080551041,18,1.0833751230165944,18,0.590619765494137
+Recovered-only · passes 10%,91,12.0,91,4.922924903439707,91,0.8459834198220051,91,0.535678391959799
