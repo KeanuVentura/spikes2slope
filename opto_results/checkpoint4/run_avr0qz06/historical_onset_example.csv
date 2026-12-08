@@ -1,0 +1,5 @@
+configuration,ecephys_session_id,unit_id,onset_edge_detections_in_cp3_example,wei_window_spikes,passes
+Original,773418906,951780414,36,1,True
+Checkpoint 3,773418906,951780414,36,1,False
+15 Hz,773418906,951780414,36,1,False
+15 Hz + 10%,773418906,951780414,36,1,False

@@ -1,0 +1,7 @@
+cre_line,group,count,median
+Pvalb,Checkpoint 3,152,0.274706867671692
+Pvalb,Recovered-only,26,0.5288107202680066
+Sst,Checkpoint 3,94,0.425795644891122
+Sst,Recovered-only,50,0.5150753768844221
+Vip,Checkpoint 3,19,0.467001675041876
+Vip,Recovered-only,33,0.604355108877722
