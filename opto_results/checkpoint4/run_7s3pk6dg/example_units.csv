@@ -1,0 +1,7 @@
+ecephys_session_id,unit_id,cre_line,hardware,panel_group,analysis_group,selected_pulses,clean_pulses,responding_pct,clean_responding_pct
+840012044,951152410,Pvalb,Laser,Strict,Checkpoint 3,75,75,26.666666666666668,26.666666666666668
+840012044,951154441,Pvalb,Laser,Recovered,Recovered-only · passes 10%,75,75,13.333333333333334,13.333333333333334
+787025148,951013948,Sst,LED,Strict,Checkpoint 3,45,45,15.555555555555555,15.555555555555555
+787025148,951032483,Sst,LED,Recovered,Recovered-only · passes 10%,45,45,11.11111111111111,11.11111111111111
+798911424,951116761,Vip,Laser,Strict,Checkpoint 3,75,75,94.66666666666667,94.66666666666667
+798911424,951113514,Vip,Laser,Recovered,Recovered-only · below 10%,75,75,8.0,8.0

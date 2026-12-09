@@ -1,0 +1,7 @@
+hardware_period,session_protocol,n_pulses,level_profile,sessions
+LED,brain_observatory_1.1,45,"1 × 15, 2.5 × 15, 4 × 15",13
+LED,functional_connectivity,45,"1 × 15, 2.5 × 15, 4 × 15",2
+Laser,brain_observatory_1.1,75,"1.3 × 25, 1.7 × 25, 2 × 25",3
+Laser,functional_connectivity,75,"0.6375 × 25, 0.7375 × 25, 0.82 × 25",2
+Laser,functional_connectivity,75,"1.3 × 25, 1.7 × 25, 2 × 25",7
+Laser,functional_connectivity,151,"1.3 × 50, 1.7 × 50, 2 × 51",1
